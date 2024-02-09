@@ -6,16 +6,17 @@
 [Source](https://stackoverflow.com/questions/49535669/naming-conventions-for-sns-sqs)
 
 
-**TOPIC:**
+
 ```
+
+```
+**TOPIC:**
 <environment>_<publishing_service>_<purpose>
 Example: `stag6_dokumentor_report_updates`
 ```
 
-**SQS:**
 ```
+**SQS:**
 <environment>-<subscribing_service>-<purpose>
 Example: `stag6-dokumentor`
-```
-
 ```
