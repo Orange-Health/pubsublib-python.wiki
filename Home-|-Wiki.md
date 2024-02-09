@@ -1,4 +1,3 @@
-Certainly! Here's your markdown beautified:
 
 ```markdown
 **Naming Convention for SNS / SQS Queues:**
