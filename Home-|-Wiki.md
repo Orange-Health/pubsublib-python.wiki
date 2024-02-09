@@ -12,8 +12,6 @@
 Example: `stag6_dokumentor_report_updates`
 ```
 
----
-
 **SQS:**
 ```
 <environment>-<subscribing_service>-<purpose>
