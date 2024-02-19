@@ -18,9 +18,9 @@
 
 4. Upload to TestPyPI:
     ```bash
-    python3 -m twine upload --repository testpypi dist/*
+    python3 -m twine upload dist/*
     ```
     When prompted, enter your credentials:
     - Username: `__token__`
     - Password: "Enter Token from Service Credentials Sheet"
-    ```
+    
